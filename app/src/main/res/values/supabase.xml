@@ -1,0 +1,4 @@
+<resources>
+    <string name="supabase_url" translatable="false">https://iphkmbryvhmsvsufrncf.supabase.co</string>
+    <string name="supabase_publishable_key" translatable="false">sb_publishable_1spVtiNpOiJ9oaFJ6CzhuQ_iBJ8eQR4</string>
+</resources>
