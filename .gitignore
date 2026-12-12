@@ -14,3 +14,6 @@ captures/
 site/Textiee-chat-debug.apk
 
 .clerk/
+
+site/.vercel/
+site/.env*.local
