@@ -1,16 +1,12 @@
-# contributing
+# Contributing
 
-yo. issues and PRs are welcome. english or japanese is fine (my japanese is around N5, so simple japanese helps lol).
+Issues and pull requests are welcome.
 
-a few things:
+- Fork the repo, make a branch, and open a PR. Small, focused changes are easier to review.
+- Keep it free software. By submitting a PR, you agree your changes are licensed under GPL-3.0-or-later, same as the rest of the repo.
+- Do not commit secrets. Publishable Clerk/Supabase keys are fine to ship in the app, but never commit a `service_role` key, signing keystore, `.env.local`, or auth token.
+- Do not weaken encryption. If you change `CryptoManager`, `ChatEngine`, `CallManager`, or the Supabase policies, explain what changed and why.
+- Test on a device or emulator when you can. There is no automated test suite yet, so mention what you ran in the PR.
+- Be decent to other people. Harassment and hate are not welcome here.
 
-- fork it, make a branch, open a PR. small focused changes are easier to review than a 40-file rewrite.
-- keep it free software. by sending a PR you agree your changes are licensed under GPL-3.0-or-later, same as the rest of the repo.
-- don't commit secrets. publishable Clerk/Supabase keys are whatever, but never commit a `service_role` key, signing keystore, `.env.local`, or a token.
-- don't break encryption on purpose. if you touch `CryptoManager`, `ChatEngine`, `CallManager`, or the SQL policies, explain what changed and why in the PR.
-- test on an actual device/emulator if you can. there's no test suite yet, so say what you ran.
-- be normal. no identity-based slurs, harassment, etc. the rude japanese in the README is a language note, not a license to be weird to people here.
-
-build/run steps and the backend setup are in the [README](README.md) and [supabase/README.md](supabase/README.md).
-
-thanks for looking. ありがとうございます。
+Build steps and backend setup are in the [README](README.md) and [supabase/README.md](supabase/README.md).
